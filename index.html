@@ -3,116 +3,115 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>Project 1: Not Gate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Home Page</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
       margin: 0;
-      text-align: center;
+      font-family: Arial, sans-serif;
     }
 
     header {
-      background-color: #ccc;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
       padding: 20px;
+      text-align: center;
     }
 
-    .container {
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      padding: 40px;
+    nav {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 10px;
+      text-align: center;
     }
 
-    .input-section,
-    .output-section {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .input-section button {
-      padding: 10px 20px;
-      font-size: 16px;
-      cursor: pointer;
-      border: 2px solid #000;
-      border-radius: 5px;
-      background-color: #fff;
-    }
-
-    .input-section button:hover {
-      background-color: #f0f0f0;
-    }
-
-    /* Increased the image size */
-    .output-section img {
-      width: 500px;
-      /* was 200px */
-      height: 150px;
-      /* added explicit height */
-      border: 2px solid #000;
-      border-radius: 5px;
-    }
-
-    .back-link {
-      display: inline-block;
-      margin: 20px 0;
-      font-size: 16px;
+    nav a {
+      color: white;
+      margin: 0 10px;
       text-decoration: none;
-      color: #000;
-      border: 2px solid #000;
-      padding: 10px 20px;
-      border-radius: 5px;
-      transition: background-color 0.3s;
+      font-size: 18px;
     }
 
-    .back-link:hover {
-      background-color: #f0f0f0;
+    .hero {
+      background: rgba(0, 0, 0, 0.4);
+      min-height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 50px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    /* Add text shadow for better readability */
+    .hero h2,
+    .hero p {
+      text-shadow: 2px 2px 5px black;
+      margin: 10px 0;
+    }
+
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      padding: 0;
+      /* removed extra padding to eliminate gap */
+      text-align: center;
     }
 
     footer {
-      background-color: #6666cc;
-      color: #fff;
-      padding: 10px;
+      background: rgba(0, 0, 0, 0.575);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    #bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
     }
   </style>
 </head>
 
 <body>
-
   <header>
-    <h2>Project 1: Not Gate</h2>
+    <h1>Fundamentals of Computing</h1>
+    <video autoplay muted loop id="bg-video">
+      <source
+        src="From KlickPin CF Pin de Crow ) en Game Decoration en 2025 _ Clases de diseño gráfico Gráficos de movimientos Gráfico de movimientos.mp4"
+        type="video/mp4">
+    </video>
   </header>
 
-  <div class="container">
-    <div class="input-section">
-      <h3>Input</h3>
-      <button onclick="changeOutput('1')">ON</button>
-      <button onclick="changeOutput('0')">OFF</button>
-    </div>
+  <nav>
+    <a href="index.html">Course</a>
+    <a href="project.html">Project</a>
+    <a href="concept.html">Concept</a>
+    <a href="database.html">Database</a>
+    <a href="documentation.html">Documentation</a>
+    <a href="devteam.html">About me</a>
+  </nav>
 
-    <div class="output-section">
-      <h3>Output</h3>
-      <img id="outputImage" src="not1.jpg" alt="NOT Gate">
-    </div>
+  <div class="hero">
+    <img src="fd.jpg" alt="fd">
+    <p>This course is an introduction to the fundamentals of Computer Science that will provide students with a
+      foundation for future courses in Computer Science. The course is a broad survey of the discipline through topics
+      that allow students to understand the capabilities of computer systems in terms of: the computer architecture;
+      operating systems and computer networks; software and software development; data organization and visualization;
+      and the potential of computing machines.</p>
   </div>
 
-  <a href="index.html" class="back-link">Back to Home</a>
-
   <footer>
-    @ Powered by UB
+    &copy; powered by ub
   </footer>
-
-  <script>
-    function changeOutput(state) {
-      if (state === '1') {
-        document.getElementById('outputImage').src = 'not1.jpg';
-      } else {
-        document.getElementById('outputImage').src = 'not2.jpg';
-      }
-    }
-  </script>
-
 </body>
 
 </html>
